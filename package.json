@@ -1,0 +1,9 @@
+{
+  "name": "thumbnail-lab",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Diseña una portada que detenga el scroll.",
+  "scripts": {
+    "start": "npx serve ."
+  }
+}
